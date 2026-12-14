@@ -1,23 +1,23 @@
-- id: elena
-  name: Elena Navarro
-  role: Software Engineer & Creative Technologist
-  tagline: Building clean, accessible digital experiences with curiosity and craft.
-  location: Madrid, Spain
-  email: elena@example.dev
-  github: https://github.com/elenanavarro
-  linkedin: https://linkedin.com/in/elenanavarro
-  avatar: /avatar-placeholder.svg
+- id: esteban
+  name: Esteban Alexander Laica Caizaguano
+  role: Desarrollador de Software Junior
+  tagline: Construyendo aplicaciones útiles, APIs REST y soluciones web con curiosidad y enfoque práctico
+  location: Madrid, España
+  email: slavkft@gmail.com
+  github: https://github.com/Esteban-Alexander-C
+  linkedin: https://www.linkedin.com/in/esteban-alexander-laica-caizaguano
+  avatar: /photo.png
   bio:
-    - "I'm a software engineer with a passion for the intersection of design and technology. I love crafting interfaces that feel intuitive and tools that make developers' lives easier."
-    - "Currently focused on frontend architecture, design systems, and creative coding. When I'm not writing code, you'll find me mentoring at local tech communities, experimenting with generative art, or hiking in the Sierra de Guadarrama."
+    - "Soy Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y actualmente amplío mi formación en Desarrollo Full Stack y Arquitecturas Cloud en Tajamar Tech. Lo que más me gusta del desarrollo es analizar problemas, entender cómo se conectan las piezas de un sistema y crear aplicaciones que respondan a necesidades reales"
+    - "Aunque mi enfoque principal está en el desarrollo backend, las APIs REST y las bases de datos, también me interesan el cloud, la automatización, el análisis de datos y la inteligencia artificial. Me considero una persona curiosa, resolutiva y colaborativa, siempre buscando aportar valor y seguir aprendiendo en proyectos reales"
   skills:
-    - TypeScript
+    - PHP
     - React
-    - Astro
-    - Node.js
     - Python
-    - Figma
-    - Accessibility
-    - Design Systems
-    - Open Source
-    - Technical Writing
+    - Java
+    - TypeScript
+    - JavaScript
+    - C#
+    - Flask
+    - APIs REST
+    - Angular

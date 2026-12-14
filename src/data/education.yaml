@@ -1,22 +1,21 @@
-- id: upm-cs
-  institution: Universidad Politécnica de Madrid
-  degree: Bachelor's Degree
-  field: Computer Science
-  startDate: 2019-09-01
-  endDate: 2023-06-30
-  description: Specialized in software engineering and human-computer interaction.
+- id: tajamar-cloud
+  institution: Tajamar Tech
+  degree: Máster
+  field: Desarrollo Full Stack y Arquitecturas Cloud
+  startDate: 2026-10-01
+  description: Formación orientada al desarrollo de aplicaciones web y soluciones empresariales en entornos cloud.
   details:
-    - "Thesis: 'Accessible Design Systems — A Pattern Language for Inclusive UI Components' (Grade: 9.2/10)"
-    - Active member of the university's open-source club and hackathon team
-    - Dean's list for 3 consecutive semesters
+    - "Desarrollo con C#/.NET, JavaScript, Angular, React y Power Platform."
+    - "Despliegue y gestión de arquitecturas en Microsoft Azure y AWS."
+    - "Preparación para certificaciones oficiales de Microsoft Power Platform, Microsoft Azure y AWS."
 
-- id: google-ux
-  institution: Google / Coursera
-  degree: Professional Certificate
-  field: UX Design
-  startDate: 2023-02-01
-  endDate: 2023-07-15
-  description: Completed the 7-course Google UX Design Professional Certificate.
+- id: ilerna-dam
+  institution: ILERNA
+  degree: Técnico Superior (Grado Superior)
+  field: Desarrollo de Aplicaciones Multiplataforma (DAM)
+  startDate: 2022-09-01
+  endDate: 2025-06-30
+  description: Ciclo formativo de grado superior enfocado en programación orientada a objetos, bases de datos y desarrollo de aplicaciones.
   details:
-    - Learned the full UX design process from research and wireframing to high-fidelity prototyping
-    - Created 3 end-to-end case studies with real user testing and iterative design
+    - "Desarrollo backend y frontend con Java, PHP, Python, Kotlin y tecnologías web."
+    - "Diseño, administración y consulta de bases de datos relacionales (MySQL, SQLite, SQL)."

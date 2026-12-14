@@ -1,34 +1,35 @@
-- id: taskflow
-  title: Taskflow
-  description: A minimalist productivity app with real-time collaboration, built with Astro and TypeScript. Features drag-and-drop Kanban boards, keyboard shortcuts, and offline support.
-  tags:
-    - Astro
-    - TypeScript
-    - IndexedDB
-    - WebSockets
-  url: https://taskflow.demo.dev
-  repo: https://github.com/elenanavarro/taskflow
-  featured: true
-
-- id: dataviz-studio
-  title: DataViz Studio
-  description: An interactive data visualization dashboard that turns raw CSV/JSON data into beautiful, shareable charts. Built with Python backend and D3.js frontend.
+- id: flask-tasks-api
+  title: Flask Tasks API
+  description: API REST para la gestión de tareas mediante operaciones CRUD, estructurada bajo el patrón Application Factory. Recibe peticiones HTTP, devuelve respuestas en formato JSON y gestiona la persistencia en SQLite a través de SQLAlchemy.
   tags:
     - Python
-    - D3.js
-    - FastAPI
-    - Data Visualization
-  url: https://dataviz-studio.demo.dev
-  repo: https://github.com/elenanavarro/dataviz-studio
+    - Flask
+    - SQLAlchemy
+    - SQLite
+    - API REST
+  repo: https://github.com/Esteban-Alexander-C/flask-tasks-api
   featured: true
 
-- id: opencontrib
-  title: OpenContrib CLI
-  description: A command-line tool that helps developers find and track their open-source contributions across GitHub. Written in Rust for blazing-fast performance.
+- id: flashcards-react
+  title: Flashcards App (React)
+  description: Aplicación web interactiva de tarjetas de estudio para repasar conceptos de JavaScript, React y TypeScript. Incluye tarjetas giratorias para revelar respuestas, barra de progreso dinámica, contador y controles de navegación con validación de límites.
   tags:
-    - Rust
-    - CLI
-    - GitHub API
-    - Open Source
-  repo: https://github.com/elenanavarro/opencontrib
+    - React
+    - TypeScript
+    - Vite
+    - Bootstrap 5
+  url: https://esteban-alexander-c.github.io/flashcards-react/
+  repo: https://github.com/Esteban-Alexander-C/flashcards-react
+  featured: true
+
+- id: flashcards-angular
+  title: Flashcards App (Angular)
+  description: Implementación equivalente de la aplicación de tarjetas de estudio desarrollada en Angular para comparar arquitecturas frontend. Permite repasar conceptos técnicos mediante tarjetas interactivas con barra de progreso dinámica y navegación controlada.
+  tags:
+    - Angular
+    - TypeScript
+    - Bootstrap 5
+    - CSS3
+  url: https://esteban-alexander-c.github.io/flashcards_angular/
+  repo: https://github.com/Esteban-Alexander-C/flashcards_angular
   featured: true

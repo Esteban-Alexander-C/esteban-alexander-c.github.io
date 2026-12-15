@@ -33,7 +33,7 @@ export function formatDate(
  * Format a date range for experience/education entries.
  *
  * @param start - Start date
- * @param end   - End date (omit or pass undefined for "Present")
+ * @param end   - End date (omit or pass undefined for "Presente")
  * @param style - Date formatting style
  */
 export function formatDateRange(
@@ -42,6 +42,6 @@ export function formatDateRange(
   style: 'short' | 'long' = 'short',
 ): string {
   const startStr = formatDate(start, style);
-  const endStr = end ? formatDate(end, style) : 'Present';
+  const endStr = end ? formatDate(end, style) : 'Presente';
   return `${startStr} — ${endStr}`;
 }

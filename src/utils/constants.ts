@@ -12,6 +12,7 @@ export const SITE_DESCRIPTION =
 /** Navigation links shown in the Navbar */
 export const NAV_LINKS = [
   { label: 'Inicio', href: '/' },
+  { label: 'Publicaciones', href: '/posts'},
   { label: 'Proyectos', href: '/projects' },
 ] as const;
 
